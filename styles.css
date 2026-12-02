@@ -434,6 +434,10 @@ h1 { margin: 0 0 0.7rem; font-size: clamp(2.8rem, 5vw, 4.4rem); }
 
 .path { padding: 0.4rem clamp(1.1rem, 3vw, 2.6rem) 1rem; }
 
+.path-label {
+  margin: 1.4rem clamp(1.1rem, 3vw, 2.6rem) 0.2rem;
+}
+
 .timeline {
   list-style: none;
   padding: 0.4rem clamp(1.1rem, 3vw, 2.6rem) 1rem;
